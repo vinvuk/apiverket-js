@@ -1,0 +1,55 @@
+{
+  "name": "apiverket",
+  "version": "0.1.0",
+  "description": "Official zero-dependency TypeScript & JavaScript client for Apiverket — unified JSON REST API for 46 Swedish government agencies (Bolagsverket, SCB, SMHI, Trafikverket, Riksdagen, Riksbanken, Skatteverket, Lantmäteriet & more).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/client.test.mjs",
+    "prepack": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "sweden",
+    "swedish-open-data",
+    "bolagsverket",
+    "scb",
+    "smhi",
+    "trafikverket",
+    "riksdagen",
+    "riksbanken",
+    "skatteverket",
+    "lantmateriet",
+    "arbetsformedlingen",
+    "elpriser",
+    "organisationsnummer",
+    "government-api",
+    "apiverket"
+  ],
+  "homepage": "https://apiverket.se/en",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vinvuk/apiverket-js.git"
+  },
+  "bugs": {
+    "url": "https://apiverket.se/en/contact/support"
+  },
+  "author": "Apiverket (Cuon Aktiebolag) <hello@apiverket.se>",
+  "license": "MIT"
+}
