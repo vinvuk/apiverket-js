@@ -1,7 +1,7 @@
 {
   "name": "apiverket",
   "version": "0.1.0",
-  "description": "Official zero-dependency TypeScript & JavaScript client for Apiverket — unified JSON REST API for 46 Swedish government agencies (Bolagsverket, SCB, SMHI, Trafikverket, Riksdagen, Riksbanken, Skatteverket, Lantmäteriet & more).",
+  "description": "Official zero-dependency TypeScript & JavaScript client for Apiverket — unified JSON REST API for 46 Swedish public data sources (30+ government agencies & open registries: Bolagsverket, SCB, SMHI, Trafikverket, Riksdagen, Riksbanken, Skatteverket, Lantmäteriet & more).",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

@@ -1,6 +1,6 @@
 # apiverket — Official TypeScript & JavaScript SDK for Swedish Public Data APIs
 
-Zero-dependency TypeScript/JavaScript client for **[Apiverket](https://apiverket.se/en)** — one unified JSON REST API covering **46 Swedish government agencies and public data sources** (`280+` GET endpoints) with preserved agency attribution (`meta.sources`).
+Zero-dependency TypeScript/JavaScript client for **[Apiverket](https://apiverket.se/en)** — one unified JSON REST API covering **46 Swedish public data sources (30+ government agencies and open registries, `280+` GET endpoints)** with preserved agency attribution (`meta.sources`).
 
 Works across **Node.js 18+**, **Bun**, **Deno**, **Cloudflare Workers**, and modern edge runtimes using native `fetch`. Try every endpoint immediately without creating an account using the built-in sandbox key (`sk_test_demo`).
 
@@ -38,7 +38,7 @@ const elevation = await client.get("/v1/geo/elevation", {
 console.log(elevation.data);
 ```
 
-## Covered Swedish Government Agencies & Data Sources (46+)
+## Covered Swedish Public Data Sources & Government Agencies (46 Sources / 30+ Agencies)
 
 | Agency / Source | TypeScript Call | Documentation |
 | --- | --- | --- |
